@@ -4,14 +4,14 @@ site_url: !ENV [SITE_URL, '']
 repo_name: GitHub
 repo_url: https://github.com/clashofcrittersbr/clashofcrittersbr.github.io
 edit_uri: edit/main/docs/
-site_author: Colaboradores da Clash of Critters BR
+site_author: Colaboradores da Wiki Urutataris BR
 
 theme:
   name: material
   language: pt-BR
   font: false
-  logo: assets/icone.svg
-  favicon: assets/icone.svg
+  logo: assets/urutataris.webp
+  favicon: assets/urutataris.webp
   features:
     - navigation.tabs
     - navigation.tabs.sticky

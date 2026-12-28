@@ -4,7 +4,7 @@ Este arquivo reúne as mudanças que afetam quem consulta a wiki. Os detalhes de
 
 ## Ainda não publicado
 
-- A wiki passa a se chamar Wiki Urutataris BR. Os temas claro e escuro passam a usar roxo e dourado em toda a wiki. Os endereços continuam os mesmos.
+- A wiki passa a se chamar Wiki Urutataris BR. Os temas claro e escuro passam a usar roxo e dourado em toda a wiki. O brasão da comunidade substitui o mapa na página inicial. Os endereços continuam os mesmos.
 
 - Conta no cabeçalho em toda a wiki: avatar, nick, nível atual e UID copiável ao lado do GitHub. O nível pode ser editado no perfil mesmo fora da lista de membros; o avatar agora é enviado por arquivo PNG/JPG/WebP. Migração 007 necessária.
 

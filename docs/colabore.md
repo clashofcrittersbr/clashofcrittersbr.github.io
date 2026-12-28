@@ -115,3 +115,7 @@ Organize a ficha por linhagem, a partir da primeira forma. Use a [ficha do Pyrop
 - As ferramentas incorporadas continuam nos sites dos seus autores. Preserve os créditos e avisos de licença de cada ferramenta; a licença de uma não se aplica automaticamente às demais.
 - Para patches enviados manualmente, siga a [política de atualização](patches-tataris.md#politica-de-atualizacao-manual). Não complete nomes, números ou requisitos que o anúncio não informa.
 - Documente a mudança no changelog e inclua uma prévia na PR. Uma correção editorial não equivale a validar todo o guia na versão atual do jogo.
+
+## Identidade da comunidade
+
+Thamires D. Rocha (Centelha) criou as versões ilustrada e vetorizada do Urutau. O brasão da Comunidade Urutataris BR foi desenvolvido com auxílio de IA a partir dessas ilustrações.

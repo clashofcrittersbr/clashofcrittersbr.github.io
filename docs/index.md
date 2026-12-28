@@ -31,7 +31,7 @@ Sua enciclopédia brasileira de Clash of Critters.
 
 </div>
 
-<img class="wiki-hero-art" src="assets/grade.svg" alt="" width="440" height="320">
+<img class="wiki-hero-art" src="assets/urutataris.webp" alt="Brasão da Comunidade Urutataris BR" width="368" height="368">
 
 </div>
 
