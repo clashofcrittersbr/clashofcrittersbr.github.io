@@ -3,7 +3,7 @@
 Esta página reúne ferramentas públicas relacionadas ao Clash of Critters. As ferramentas externas são mantidas pelo **Tatari Companion**, enquanto a wiki continua responsável pelo conteúdo editorial, fontes e traduções.
 
 !!! warning "Ferramentas comunitárias externas"
-    O Tatari Companion é um projeto independente da wiki Clash of Critters BR. Regras, cálculos e mapas podem mudar conforme o jogo. Confira a versão exibida na ferramenta e compare resultados com o jogo.
+    O Tatari Companion é um projeto independente da Wiki Urutataris BR. Regras, cálculos e mapas podem mudar conforme o jogo. Confira a versão exibida na ferramenta e compare resultados com o jogo.
 
 ## Tatari Companion
 

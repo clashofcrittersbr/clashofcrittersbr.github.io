@@ -1,14 +1,14 @@
 .members-directory {
-  --members-surface: #f2f7f0;
-  --members-ink: #193b30;
-  --members-muted: #3c6455;
-  --members-border: #a6c5ae;
+  --members-surface: #faf7ff;
+  --members-ink: #201332;
+  --members-muted: #564568;
+  --members-border: #baa7d5;
 }
 [data-md-color-scheme="slate"] .members-directory {
-  --members-surface: #17342d;
-  --members-ink: #f4f8f1;
-  --members-muted: #c4dccb;
-  --members-border: #4f7761;
+  --members-surface: #271a3c;
+  --members-ink: #fffaff;
+  --members-muted: #cfc1e1;
+  --members-border: #594275;
 }
 .members-directory section { margin: 1.25rem 0 1.8rem; }
 .md-typeset .members-directory h2 { color: var(--members-ink); }
@@ -30,7 +30,7 @@
   margin: 0;
   padding: .8rem .95rem;
   border: 1px solid var(--members-border);
-  border-inline-start: .22rem solid #f2c879;
+  border-inline-start: .22rem solid #f4bc42;
   border-radius: .65rem;
   background: var(--members-surface);
   color: var(--members-ink);
@@ -45,7 +45,7 @@
   border-radius: .7rem;
 }
 .account-form .account-listing label { display: flex; align-items: flex-start; gap: .65rem; }
-.account-form .account-listing input[type="checkbox"] { flex: none; width: 1.25rem; min-height: 1.25rem; height: 1.25rem; margin: .15rem 0 0; accent-color: #17704e; }
+.account-form .account-listing input[type="checkbox"] { flex: none; width: 1.25rem; min-height: 1.25rem; height: 1.25rem; margin: .15rem 0 0; accent-color: #572a91; }
 .account-listing p { margin: .55rem 0 0; font-size: .78rem; font-weight: 400; }
 
 .members-toolbar {
@@ -68,7 +68,7 @@
   font: inherit;
 }
 .members-toolbar input:focus-visible {
-  outline: 3px solid #f2c879;
+  outline: 3px solid #f4bc42;
   outline-offset: 2px;
 }
 .members-toolbar input:disabled { opacity: .6; }

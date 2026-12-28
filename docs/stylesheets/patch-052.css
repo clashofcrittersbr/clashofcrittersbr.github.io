@@ -62,7 +62,7 @@
 .patch-boss-table caption { padding: .5rem 0; text-align: left; color: var(--wiki-muted); font-size: .7rem; }
 .patch-boss-table .patch-wave-column { width: 3.1rem; }
 .patch-boss-table thead th { padding: .7rem .6rem; background: var(--wiki-header); color: #fff; text-align: left; border-bottom: 3px solid var(--wiki-gold); }
-.patch-boss-table thead small { display: block; font-size: .62rem; color: #f2c879; font-weight: 400; }
+.patch-boss-table thead small { display: block; font-size: .62rem; color: #f4bc42; font-weight: 400; }
 .patch-boss-table tbody th { text-align: center; font-size: .8rem; }
 .patch-boss-table td, .patch-boss-table tbody th { padding: .55rem .4rem; border-bottom: 1px solid var(--wiki-border); vertical-align: middle; }
 .patch-boss-table tbody tr:last-child > * { border-bottom: 0; }

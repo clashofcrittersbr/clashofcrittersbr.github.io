@@ -33,7 +33,7 @@
   padding: .7rem .8rem;
   border-bottom: 2px solid var(--wiki-gold);
   background: var(--wiki-header);
-  color: #f8fbf9;
+  color: #faf7ff;
 }
 .formation-viewer__toolbar strong { font-size: .78rem; }
 .formation-viewer__actions {
@@ -64,7 +64,7 @@
   color: var(--wiki-header);
 }
 .formation-viewer__actions :is(a, button):focus-visible {
-  outline: 3px solid #f8fbf9;
+  outline: 3px solid #faf7ff;
   outline-offset: 2px;
 }
 .formation-viewer iframe {
