@@ -1,41 +1,43 @@
 :root {
   --md-text-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --wiki-header: #133732;
-  --wiki-gold: #f2c879;
+  --wiki-header: #572a91;
+  --wiki-gold: #f4bc42;
   --wiki-radius: .7rem;
 }
 
 [data-md-color-primary="custom"] {
   --md-primary-fg-color: var(--wiki-header);
-  --md-primary-fg-color--light: #29564d;
-  --md-primary-fg-color--dark: #0e2925;
-  --md-primary-bg-color: #f8fbf9;
+  --md-primary-fg-color--light: #7549aa;
+  --md-primary-fg-color--dark: #201332;
+  --md-primary-bg-color: #faf7ff;
+  --md-footer-bg-color: #201332;
 }
 
 [data-md-color-scheme="default"] {
-  --md-accent-fg-color: #176950;
-  --md-typeset-a-color: #126249;
-  --md-default-bg-color: #f6f9f7;
-  --md-default-fg-color: #1c2d28;
+  --md-accent-fg-color: #7549aa;
+  --md-typeset-a-color: #572a91;
+  --md-default-bg-color: #faf7ff;
+  --md-default-fg-color: #201332;
   --wiki-surface: #fff;
-  --wiki-border: #d4e3da;
-  --wiki-muted: #455e54;
-  --wiki-tile-accent: #e1f1e9;
-  --wiki-dojo-accent: #f7ead1;
-  --wiki-horde-accent: #eee8f6;
+  --wiki-border: #e2d7f1;
+  --wiki-muted: #564568;
+  --wiki-tile-accent: #eee5fc;
+  --wiki-dojo-accent: #fff0c9;
+  --wiki-horde-accent: #eee5fc;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-accent-fg-color: #b4e6cf;
-  --md-typeset-a-color: #a6e1c8;
-  --md-default-bg-color: #101c1a;
-  --md-default-fg-color: #e8f1eb;
-  --wiki-surface: #182824;
-  --wiki-border: #39534a;
-  --wiki-muted: #bfd0c6;
-  --wiki-tile-accent: #244b3e;
+  --md-accent-fg-color: #ffda83;
+  --md-code-bg-color: #32204b;
+  --md-typeset-a-color: #d7baff;
+  --md-default-bg-color: #160e24;
+  --md-default-fg-color: #fffaff;
+  --wiki-surface: #271a3c;
+  --wiki-border: #594275;
+  --wiki-muted: #cfc1e1;
+  --wiki-tile-accent: #3e285e;
   --wiki-dojo-accent: #503f28;
-  --wiki-horde-accent: #433651;
+  --wiki-horde-accent: #3e285e;
 }
 
 .md-header {
@@ -129,8 +131,8 @@
   overflow: hidden;
   padding: clamp(1.2rem, 4vw, 2.9rem);
   border-radius: calc(var(--wiki-radius) * 1.35);
-  background: linear-gradient(125deg, #102d29, #19463d 72%, #183c35);
-  color: #e6f3ec;
+  background: linear-gradient(125deg, #201332, #572a91 72%, #391c61);
+  color: #fff0c9;
 }
 
 .wiki-hero-copy {
@@ -139,7 +141,7 @@
 
 .md-typeset .wiki-eyebrow {
   margin: 0 0 .55rem;
-  color: #bce0d1;
+  color: #f4bc42;
   font-size: .57rem;
   font-weight: 750;
   letter-spacing: .14em;
@@ -150,13 +152,15 @@
   color: #fff;
   font-size: clamp(1.7rem, 5.2vw, 3.05rem);
   line-height: 1.02;
-  letter-spacing: -.055em;
+  letter-spacing: -.035em;
+  text-wrap: balance;
 }
 
 .md-typeset .wiki-hero h1 + p {
   max-width: 19rem;
+  text-wrap: balance;
   margin: .75rem 0 1.25rem;
-  color: #d5e9e0;
+  color: #fff0c9;
   font-size: .9rem;
 }
 
@@ -168,7 +172,8 @@
   display: block;
   width: 100%;
   height: auto;
-  max-height: 14rem;
+  max-height: 15rem;
+  filter: drop-shadow(0 .4rem .55rem #160e2455);
   object-fit: contain;
 }
 
@@ -183,19 +188,19 @@
 .md-typeset .wiki-hero .wiki-primary {
   border-color: var(--wiki-gold);
   background: var(--wiki-gold);
-  color: #202820;
+  color: #201332;
 }
 
 .md-typeset .wiki-hero .wiki-secondary {
-  border-color: #a7c7b8;
-  color: #f5fbf7;
+  border-color: #d7baff;
+  color: #fffaff;
 }
 
 .md-typeset .wiki-hero .md-button:hover,
 .md-typeset .wiki-hero .md-button:focus-visible {
   border-color: #fff;
   background: #fff;
-  color: #14372e;
+  color: #201332;
 }
 
 .wiki-modes,
@@ -298,7 +303,9 @@
 
   /* O Markdown envolve a ilustração em um parágrafo, que também ocupa espaço na grade. */
   .wiki-hero > p {
-    display: none;
+    grid-row: 1;
+    width: min(56%, 10rem);
+    justify-self: center;
   }
 
   .wiki-hero-copy > p:last-child {
@@ -367,11 +374,11 @@
 }
 
 .wiki-tier--a {
-  --wiki-tier-accent: #92c8ad;
+  --wiki-tier-accent: #54c9ec;
 }
 
 .wiki-tier--b {
-  --wiki-tier-accent: #b5a9d1;
+  --wiki-tier-accent: #bc9ae7;
 }
 
 .md-typeset .wiki-tier h3 {
@@ -426,6 +433,10 @@
 
 
 /* Entrada comunitária: deixa claros os primeiros passos para participar da wiki. */
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):not(.wiki-secondary):not(:hover):not(:focus) {
+  color: var(--md-typeset-a-color);
+}
+
 .wiki-join {
   display: flex;
   flex-wrap: wrap;

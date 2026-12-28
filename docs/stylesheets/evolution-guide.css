@@ -13,7 +13,7 @@
 .evolution-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin: 1rem 0; }
 .evolution-choice { min-width: 0; padding: 1rem; border: 1px solid var(--wiki-border); border-top: 4px solid var(--evolution-element); border-radius: var(--wiki-radius); background: var(--wiki-surface); }
 .md-typeset .evolution-choice h3 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .8rem; }
-.evolution-element-icon { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--evolution-element); color: #133732; flex: none; }
+.evolution-element-icon { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--evolution-element); color: #572a91; flex: none; }
 .evolution-element-icon svg { width: 1.3rem; height: 1.3rem; fill: currentColor; }
 .md-typeset .evolution-choice p { font-size: .76rem; }
 .md-typeset .evolution-priority { padding: .65rem; border-radius: .4rem; background: var(--wiki-tile-accent); }

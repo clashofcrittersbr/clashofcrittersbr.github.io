@@ -20,18 +20,18 @@ hide:
 
 <div class="wiki-hero-copy" markdown="1">
 
-<p class="wiki-eyebrow">WIKI DA COMUNIDADE · PT-BR</p>
+<p class="wiki-eyebrow">CLASH OF CRITTERS · PT-BR</p>
 
-# Clash of Critters BR
+# Wiki Urutataris BR
 
-Guias para começar, consultar formações e aproveitar os eventos do jogo.
+Sua enciclopédia brasileira de Clash of Critters.
 
 [Explorar formações](formacoes/index.md){ .md-button .md-button--primary .wiki-primary }
 [Guia de iniciante](comece-aqui.md){ .md-button .wiki-secondary }
 
 </div>
 
-<img class="wiki-hero-art" src="assets/grade.svg" alt="" width="440" height="320">
+<img class="wiki-hero-art" src="assets/urutataris.webp" alt="Brasão da Comunidade Urutataris BR" width="1254" height="1254">
 
 </div>
 
