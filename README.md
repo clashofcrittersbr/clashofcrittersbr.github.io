@@ -4,6 +4,10 @@ Wiki independente de fãs em português, feita com MkDocs e publicada no GitHub 
 
 [Abrir a wiki](https://clashofcrittersbr.github.io/)
 
+## Retomar o projeto
+
+Comece por [Contexto](CONTEXTO.md) e [Estado atual](STATUS.md). Consulte as [instruções para agentes](AGENTS.md) e o [plano de trabalho](ROADMAP.md) antes de iniciar uma entrega.
+
 ## Onde editar
 
 | Caminho | O que contém |
