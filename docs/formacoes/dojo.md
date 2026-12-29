@@ -10,7 +10,13 @@ No Dojo, duas equipes de cinco Tataris disputam insígnias. Cada insígnia melho
 
 Escolha o elemento, a dificuldade e a fase no catálogo abaixo. Abra a formação para comparar o tabuleiro e os Tataris com a sua equipe.
 
-[Consultar formações](#catalogo-de-formacoes){ .md-button .md-button--primary } [Requisitos de entrada](#requisitos-de-entrada){ .md-button } [Relatos de jogadores](#formacoes-por-elemento-e-fase){ .md-button }
+<div class="formation-intro__actions" markdown="1">
+
+[Consultar formações](#catalogo-de-formacoes){ .md-button .md-button--primary }
+[Requisitos de entrada](#requisitos-de-entrada){ .md-button }
+[Relatos de jogadores](#formacoes-por-elemento-e-fase){ .md-button }
+
+</div>
 
 </div>
 

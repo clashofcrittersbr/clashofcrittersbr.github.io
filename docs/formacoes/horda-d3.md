@@ -3,7 +3,7 @@
 ## Estratégia do Duplo Tubarão
 
 > **Créditos da criação original:** Migby  
-> Traduzido e adaptado para a Wiki PT-BR do Clash of Critters.
+> Traduzido e adaptado para a Wiki Urutataris BR.
 
 ## 1. Visão geral e fator sorte (RNG)
 

@@ -1,6 +1,8 @@
 # Pyropup · Evoluções e provas {#pyropup}
 
-[← Ficha da família Pyropup](../tataris/pyropup.md)
+<nav class="wiki-breadcrumb" aria-label="Caminho">
+<a href="../../tataris/">Catálogo de Tataris</a> <span aria-hidden="true">/</span> <a href="../../tataris/pyropup/">Família Pyropup</a> <span aria-hidden="true">/</span> <span aria-current="page">Evoluções e provas</span>
+</nav>
 
 **Fogo · Guardião · Linhagem T1 a T4**
 

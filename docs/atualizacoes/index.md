@@ -16,10 +16,9 @@ Acompanhe os anúncios do jogo e as melhorias da wiki.
 
 ## Patches e fontes
 
+Confira o resumo de cada versão, suas fontes e o estado das informações:
+
 - [0.53 · Prévia de atualização](../previas/sharpup.md) — anúncio oficial de Sharpup e o que ainda depende do lançamento global.
-
-Confira o resumo de cada versão, suas fontes e o estado das informações.
-
 - [0.52.1 · Lançamento global](../previas/roost.md) — identificação das lojas para o conteúdo apresentado no vídeo 0.52.
 - [Índice de patches e fontes](../patches-tataris.md) — versões anteriores e referências.
 

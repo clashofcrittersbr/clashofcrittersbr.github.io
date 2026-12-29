@@ -10,7 +10,12 @@ O Desafio de Chefe tem uma classificação própria. A posição considera o ní
 
 Consulte o chefe e a dificuldade da sua partida no catálogo comunitário, depois adapte a composição ao seu elenco.
 
-[Ver formações](#formacoes-da-comunidade){ .md-button .md-button--primary } [Preparar a tentativa](#como-preparar-a-tentativa){ .md-button }
+<div class="formation-intro__actions" markdown="1">
+
+[Ver formações](#formacoes-da-comunidade){ .md-button .md-button--primary }
+[Preparar a tentativa](#como-preparar-a-tentativa){ .md-button }
+
+</div>
 
 </div>
 

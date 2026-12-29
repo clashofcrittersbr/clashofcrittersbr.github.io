@@ -1,14 +1,14 @@
 # Times de eventos
 
-Encontre jogadores para dividir os eventos, monte um time fixo e confirme quem vai participar de cada edição.
+Encontre jogadores para dividir os eventos, monte um time fixo e confirme quem vai participar de cada edição. A rotação regular aparece automaticamente com virada às **00:00 UTC**.
 
-1. **Entre em um time fixo.** O líder recebe seu pedido e aprova os integrantes.
-2. **Escolha uma edição do evento.** A rotação regular aparece automaticamente, com início e fim na virada do jogo às 00:00 UTC. Você pode organizar a próxima edição antes de ela começar.
-3. **Solicite sua vaga.** Depois da aprovação, copie os UIDs para combinar os convites no jogo.
+<div class="wiki-action-bar" markdown="1">
 
-[Minha conta](../conta.md){ .md-button data-groups-account-link } · [Membros da comunidade](../membros.md) · [Qual Tatari escolher?](../eventos/escolha-tatari.md)
+[Minha conta](../conta.md){ .md-button .md-button--primary data-groups-account-link }
+[Membros da comunidade](../membros.md){ .md-button }
+[Qual Tatari escolher?](../eventos/escolha-tatari.md){ .md-button }
 
-Os times e participantes confirmados são públicos. Para participar, entre na conta e publique seu Nick, UID e nível da conta na lista de membros. O nível é necessário para novos pedidos de entrada e inscrições; disponibilidade e objetivo são opcionais e ajudam o líder a combinar o time. O cadastro aqui organiza os jogadores; os convites do jogo continuam sendo combinados entre vocês. Links de Discord e recados publicados pelo líder também ficam visíveis aos visitantes.
+</div>
 
 <div class="event-groups" data-event-groups>
   <p class="eg-status" role="status" aria-live="polite" data-eg-status>Carregando times…</p>
@@ -37,6 +37,14 @@ Os times e participantes confirmados são públicos. Para participar, entre na c
     </section>
   </div>
 </div>
+
+## Como participar em 3 passos
+
+1. **Entre em um time fixo.** O líder recebe seu pedido e aprova os integrantes.
+2. **Escolha uma edição do evento.** Você pode organizar a próxima edição antes de ela começar (virada às 00:00 UTC).
+3. **Solicite sua vaga.** Depois da aprovação, copie os UIDs para combinar os convites no jogo.
+
+Os times e participantes confirmados são públicos. Para participar, entre na conta e publique seu Nick, UID e nível da conta na lista de membros. O nível é necessário para novos pedidos de entrada e inscrições; disponibilidade e objetivo são opcionais e ajudam o líder a combinar o time. O cadastro aqui organiza os jogadores; os convites do jogo continuam sendo combinados entre vocês. Links de Discord e recados publicados pelo líder também ficam visíveis aos visitantes.
 
 ## Calendário dos eventos regulares
 

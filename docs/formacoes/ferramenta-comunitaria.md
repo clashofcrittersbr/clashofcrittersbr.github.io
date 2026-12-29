@@ -2,7 +2,7 @@
 
 O projeto **Critters: Dojo Formations**, criado por um jogador BR da comunidade, reúne formações visuais dos cinco Dojos elementais e de chefes. A consulta está incorporada ao guia de cada modo, para você consultar a equipe sem sair da wiki.
 
-<div class="wiki-quick" markdown="1">
+<div class="wiki-quick wiki-quick--two" markdown="1">
 
 <div class="wiki-tile" markdown="1">
 

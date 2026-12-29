@@ -1,6 +1,6 @@
-import { getSupabase } from './site-auth.mjs';
-
-const db = getSupabase();
+// Renderiza o acesso à conta imediatamente e hidrata a sessão sob demanda,
+// evitando que falhas ou lentidão no CDN do Supabase ocultem o botão "Entrar".
+let db = null;
 let revision = 0;
 
 function accountLink() {
@@ -103,15 +103,21 @@ async function renderSession(session) {
     const img = document.createElement('img');
     img.src = data.avatar_url;
     img.alt = '';
-    img.width = 28;
-    img.height = 28;
+    img.width = 26;
+    img.height = 26;
     img.onerror = () => { img.remove(); icon.textContent = '●'; };
     icon.replaceChildren(img);
   }
 }
 
-function initHeaderAccount() {
+async function initHeaderAccount() {
   accountLink();
+  try {
+    const { getSupabase } = await import('./site-auth.mjs');
+    db = getSupabase();
+  } catch {
+    return;
+  }
   if (!db) return;
   db.auth.getSession().then(({ data }) => renderSession(data.session)).catch(() => {});
   db.auth.onAuthStateChange((_event, session) => {

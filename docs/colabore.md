@@ -6,7 +6,7 @@ A wiki cresce com quem joga e compartilha o que funcionou. Você não precisa se
 
 <div class="wiki-contribute-path" markdown="1">
 
-### Entrar na comunidade
+## Entrar na comunidade
 
 Guarde seu Nick e UID, escolha se quer aparecer na lista pública e fique disponível para os times.
 
@@ -16,7 +16,7 @@ Guarde seu Nick e UID, escolha se quer aparecer na lista pública e fique dispon
 
 <div class="wiki-contribute-path" markdown="1">
 
-### Encontrar jogadores
+## Encontrar jogadores
 
 Veja os membros que optaram pela lista e procure um time para a próxima edição de evento.
 
@@ -26,7 +26,7 @@ Veja os membros que optaram pela lista e procure um time para a próxima ediçã
 
 <div class="wiki-contribute-path" markdown="1">
 
-### Compartilhar uma descoberta
+## Compartilhar uma descoberta
 
 Uma formação, correção, captura ou fonte bem identificada já ajuda. Use os modelos desta página para a equipe entender o contexto.
 
