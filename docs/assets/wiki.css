@@ -207,7 +207,7 @@
 
 .wiki-community-cta {
   display: block;
-  width: min(100%, 23rem);
+  width: min(100%, 24rem);
   margin-top: .55rem;
   text-decoration: none;
 }
@@ -217,7 +217,25 @@
   filter: brightness(1.08) drop-shadow(0 .25rem .45rem #160e2455);
 }
 
-.wiki-community-cta img { display: block; width: 100%; height: auto; }
+.wiki-community-cta:active {
+  filter: brightness(.78) drop-shadow(0 .1rem .2rem #160e2455);
+  transform: translateY(1px);
+}
+
+.wiki-community-cta img {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  height: auto;
+}
+
+@media (max-width: 580px) {
+  .wiki-community-cta,
+  .wiki-community-cta img {
+    width: min(100%, 20rem);
+    max-width: 100%;
+  }
+}
 
 .md-typeset .wiki-hero .md-button:hover,
 .md-typeset .wiki-hero .md-button:focus-visible {
