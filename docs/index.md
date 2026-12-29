@@ -48,7 +48,6 @@ Crie seu perfil com Nick e UID para aparecer na lista pública, encontrar jogado
 <div class="wiki-join-actions" markdown="1">
 
 [Entrar ou criar perfil](conta.md){ .md-button .md-button--primary }
-[Encontrar um time](comunidade/times.md){ .md-button }
 
 </div>
 
@@ -99,9 +98,8 @@ Encontre nos Guias as formações do modo que você está jogando.
 
 ### Eventos
 
-Consulte guias e ferramentas dos eventos.
+Consulte os guias dos eventos e encontre uma edição para jogar.
 
-- [Encontrar um time](comunidade/times.md)
 - [Corrida do Ouro](eventos/corrida-do-ouro.md)
 - [Caça ao Tesouro](eventos/caca-ao-tesouro.md)
 - [Todos os eventos](eventos/index.md)

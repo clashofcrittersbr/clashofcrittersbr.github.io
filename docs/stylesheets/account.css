@@ -99,10 +99,10 @@
 .account-avatar img { width: 88px; height: 88px; object-fit: cover; border: 2px solid var(--account-gold); border-radius: 50%; grid-row: span 2; }
 .account-avatar img[hidden] { display: none; }
 .account-avatar p { margin: 0; font-size: .8rem; }
-.site-account-widget { display: inline-flex; align-items: center; gap: .2rem; margin-left: .45rem; min-width: 0; }
+.site-account-widget { display: inline-flex; align-items: center; gap: .2rem; flex: 0 1 auto; margin-left: .45rem; min-width: 0; }
 .site-account-link { display: inline-flex; align-items: center; gap: .4rem; min-height: 40px; max-width: 13rem; padding: .2rem .5rem; border: 1px solid #d4ba73; border-radius: 999px; color: #f6e7b8; font-size: .65rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .site-account-link:hover, .site-account-link:focus-visible, .site-account-copy:hover, .site-account-copy:focus-visible { background: #f4bc42; color: #201332; }
-.site-account-details { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.site-account-details { display: flex; flex: 1 1 auto; flex-direction: column; min-width: 0; line-height: 1.25; }
 .site-account-label, .site-account-meta { overflow: hidden; text-overflow: ellipsis; }
 .site-account-meta { display: block; font-size: .53rem; font-weight: 500; }
 .site-account-meta[hidden], .site-account-copy[hidden] { display: none; }

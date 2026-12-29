@@ -4,6 +4,10 @@ Este arquivo reúne as mudanças que afetam quem consulta a wiki. Os detalhes de
 
 ## Ainda não publicado
 
+- Filtros do Catálogo ganharam rótulos associados, foco mais evidente e um estado vazio mais legível; o diretório de membros informa seu carregamento e seus estados vazios sem deslocar o layout.
+- O acesso à conta no cabeçalho pode encolher em telas estreitas sem forçar transbordamento; títulos ancorados agora respeitam a altura do cabeçalho e controles interativos têm foco visível consistente.
+- A página inicial deixa de repetir o atalho para times em dois blocos: a chamada de comunidade fica dedicada ao perfil e a área de Eventos passa a concentrar os guias e a visão geral dos eventos.
+
 - A wiki passa a se chamar Wiki Urutataris BR. Os temas claro e escuro passam a usar roxo e dourado em toda a wiki. O brasão da comunidade substitui o mapa na página inicial. Os endereços continuam os mesmos.
 
 - Conta no cabeçalho em toda a wiki: avatar, nick, nível atual e UID copiável ao lado do GitHub. O nível pode ser editado no perfil mesmo fora da lista de membros; o avatar agora é enviado por arquivo PNG/JPG/WebP. Migração 007 necessária.

@@ -8,12 +8,12 @@ Aqui aparecem apenas pessoas que escolheram publicar seu **nome de jogo e UID**.
 
 [Encontrar times de eventos](comunidade/times.md){ .md-button }
 
-<div class="members-directory" data-members-directory>
+<div class="members-directory" data-members-directory aria-busy="true">
   <div class="members-toolbar">
     <label for="members-search">Buscar por Nick ou UID</label>
     <input id="members-search" data-members-search type="search" placeholder="Digite um Nick ou UID" autocomplete="off" aria-controls="members-active-list members-inactive-list" disabled>
   </div>
-  <p class="members-summary" role="status" data-members-summary hidden></p>
+  <p class="members-summary" role="status" aria-live="polite" data-members-summary hidden></p>
   <p class="members-status" role="status" data-members-status>Carregando membros…</p>
   <section aria-labelledby="members-active-title">
     <h2 id="members-active-title">Ativos <span class="members-count" data-members-active-count></span></h2>

@@ -41,10 +41,12 @@ async function initDirectory() {
   const root = document.querySelector('[data-members-directory]');
   if (!root) return;
   const status = root.querySelector('[data-members-status]');
+  const finish = () => root.setAttribute('aria-busy', 'false');
   const supabase = getSupabase();
   if (!supabase) {
     status.textContent = 'A lista de membros está temporariamente indisponível.';
     status.dataset.kind = 'error';
+    finish();
     return;
   }
 
@@ -93,9 +95,11 @@ async function initDirectory() {
     search.addEventListener('input', render);
     render();
     status.hidden = true;
+    finish();
   } catch {
     status.textContent = 'Não foi possível carregar a lista agora. Tente novamente mais tarde.';
     status.dataset.kind = 'error';
+    finish();
   }
 }
 

@@ -38,6 +38,7 @@
 .members-name { display: block; overflow-wrap: anywhere; font-weight: 750; }
 .members-uid { display: block; margin-top: .25rem; overflow-wrap: anywhere; color: var(--members-muted); font-size: .78rem; }
 .members-empty { color: var(--members-muted); }
+.members-empty { grid-column: 1 / -1; padding: 1rem .95rem!important; border-style: dashed!important; border-inline-start-width: 1px!important; }
 .account-listing {
   margin: .25rem 0;
   padding: .7rem .8rem;
