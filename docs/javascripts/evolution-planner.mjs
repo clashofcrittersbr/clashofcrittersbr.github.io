@@ -1,4 +1,3 @@
-import { currentUser, getSupabase } from './site-auth.mjs';
 import { confirmDialog, notify } from './site-dialogs.mjs';
 
 const CATALOG_URL = new URL('../assets/data/planner-families.json', import.meta.url);
@@ -239,9 +238,15 @@ async function initPlanner() {
   const cloudSave = root.querySelector('[data-planner-cloud-save]');
   const cloudLoad = root.querySelector('[data-planner-cloud-load]');
   const accountLabel = root.querySelector('[data-planner-account]');
-  const supabase = getSupabase();
+  let supabase = null;
   let user = null;
-  try { user = await currentUser(); } catch { /* O plano local continua disponível. */ }
+  message('Catálogo carregado. Seu progresso é privado.');
+  render();
+  try {
+    const auth = await import('./site-auth.mjs');
+    supabase = auth.getSupabase();
+    user = await auth.currentUser();
+  } catch { /* O plano local continua disponível mesmo sem rede/CDN. */ }
   if (user && supabase) {
     accountLabel.textContent = 'Conta conectada. Você pode guardar ou recuperar uma cópia privada do plano.';
     cloudSave.disabled = false;
@@ -276,9 +281,6 @@ async function initPlanner() {
     } catch { message('Não foi possível carregar o plano da conta. Seu plano local foi preservado.', 'error'); }
     finally { cloudLoad.disabled = false; }
   });
-
-  message('Catálogo carregado. Seu progresso é privado.');
-  render();
 }
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initPlanner);

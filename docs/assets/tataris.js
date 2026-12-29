@@ -5,28 +5,83 @@
   if (catalog) {
     const search = catalog.querySelector('#tc-search');
     const selects = ['element', 'tier', 'use'].map(key => catalog.querySelector(`#tc-${key}`));
+    const sortSelect = catalog.querySelector('#tc-sort');
+    const grid = catalog.querySelector('.tc-grid');
     const cards = [...catalog.querySelectorAll('.tc-card')];
-    function filter() {
+    const bar = catalog.querySelector('.tc-filter-bar');
+    const clearBtn = catalog.querySelector('#tc-clear');
+    const emptyReset = catalog.querySelector('[data-tc-reset]');
+
+    const writeUrl = () => {
+      const url = new URL(location.href);
+      const set = (k, v) => v ? url.searchParams.set(k, v) : url.searchParams.delete(k);
+      set('q', search.value.trim());
+      set('el', selects[0].value);
+      set('tier', selects[1].value);
+      set('use', selects[2].value);
+      set('sort', sortSelect && sortSelect.value !== 'default' ? sortSelect.value : '');
+      history.replaceState(history.state, '', url);
+    };
+
+    const sortCards = () => {
+      const mode = sortSelect ? sortSelect.value : 'default';
+      const sorted = [...cards].sort((a, b) => {
+        if (mode === 'name-asc') return a.dataset.name.localeCompare(b.dataset.name, 'pt-BR');
+        if (mode === 'tier-asc') return a.dataset.tier.localeCompare(b.dataset.tier) || a.dataset.name.localeCompare(b.dataset.name, 'pt-BR');
+        if (mode === 'tier-desc') return b.dataset.tier.localeCompare(a.dataset.tier) || a.dataset.name.localeCompare(b.dataset.name, 'pt-BR');
+        return Number(a.dataset.order) - Number(b.dataset.order);
+      });
+      sorted.forEach(card => grid.append(card));
+    };
+
+    function filter(updateUrl = true) {
       const query = normalize(search.value.trim());
+      const hasActive = Boolean(query || selects.some(s => s.value) || (sortSelect && sortSelect.value !== 'default'));
       let total = 0;
       cards.forEach(card => {
-        const matches = normalize(card.dataset.name).includes(query) && selects.every(input => !input.value || card.dataset[input.id.slice(3)] === input.value);
+        const matches = normalize(card.dataset.name).includes(query)
+          && selects.every(input => !input.value || card.dataset[input.id.slice(3)] === input.value);
         card.hidden = !matches;
         total += Number(matches);
       });
       catalog.querySelector('#tc-count').textContent = `${total} ${total === 1 ? 'forma encontrada' : 'formas encontradas'} de ${cards.length}`;
       catalog.querySelector('#tc-empty').hidden = total !== 0;
+      if (clearBtn) clearBtn.hidden = !hasActive;
+      if (updateUrl) writeUrl();
     }
-    search.addEventListener('input', filter);
-    selects.forEach(input => input.addEventListener('change', filter));
-    catalog.querySelector('#tc-clear').addEventListener('click', () => {
+
+    const clearAll = () => {
       search.value = '';
       selects.forEach(input => { input.value = ''; });
-      filter();
+      if (sortSelect) sortSelect.value = 'default';
+      sortCards();
+      filter(true);
       search.focus();
+    };
+
+    // Restaura contexto de filtros ao retornar da ficha
+    const params = new URL(location.href).searchParams;
+    if (params.get('q')) search.value = params.get('q');
+    ['el', 'tier', 'use'].forEach((param, i) => {
+      const val = params.get(param);
+      if (val && [...selects[i].options].some(opt => opt.value === val)) selects[i].value = val;
     });
+    if (sortSelect && params.get('sort') && [...sortSelect.options].some(opt => opt.value === params.get('sort'))) {
+      sortSelect.value = params.get('sort');
+    }
+
+    search.addEventListener('input', () => filter(true));
+    selects.forEach(input => input.addEventListener('change', () => filter(true)));
+    if (sortSelect) sortSelect.addEventListener('change', () => { sortCards(); filter(true); });
+    if (clearBtn) clearBtn.addEventListener('click', clearAll);
+    if (emptyReset) emptyReset.addEventListener('click', clearAll);
+
     catalog.querySelector('.tc-filters').hidden = false;
+    if (bar) bar.hidden = false;
+    sortCards();
+    filter(false);
   }
+
   const profile = document.querySelector('.tc-profile');
   if (!profile) return;
   const tabs = [...profile.querySelectorAll('[data-form]')];
@@ -50,7 +105,7 @@
     if (writeUrl) {
       const url = new URL(location.href);
       url.searchParams.set('tier', key);
-      if (/^#forma-t[1-4]$/.test(url.hash)) url.hash = ''; // A stale fragment must not override the chosen tab on reload.
+      if (/^#forma-t[1-4]$/.test(url.hash)) url.hash = '';
       history.replaceState(null, '', url);
     }
   }

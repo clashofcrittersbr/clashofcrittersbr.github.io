@@ -1,1 +1,233 @@
-.tierlist-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}.tierlist-actions button,.tier-import{background:var(--md-primary-fg-color);color:#fff;border:0;border-radius:.35rem;padding:.55rem .8rem;cursor:pointer}.tier-import input{display:none}.tierlist-actions span{opacity:.75;font-size:.9rem}.tierlist-board{display:grid;gap:.75rem}.tierlist-zone{display:grid;grid-template-columns:5rem 1fr;min-height:4rem;border:1px solid var(--md-default-fg-color--light);border-radius:.5rem;overflow:hidden;background:var(--md-code-bg-color)}.tierlist-zone h3{margin:0;padding:1rem .5rem;text-align:center;background:var(--md-primary-fg-color);color:#fff}.tierlist-zone[data-tier="T1"] h3{background:#bd2c3b}.tierlist-zone[data-tier="T2"] h3{background:#d77b24}.tierlist-zone[data-tier="T3"] h3{background:#c2a41e}.tierlist-zone[data-tier="T4"] h3{background:#45804a}.tierlist-zone[data-tier="pool"]{margin-top:1rem}.tierlist-zone[data-tier="pool"] h3{background:#566070}.tierlist-items{display:flex;flex-wrap:wrap;gap:.5rem;padding:.65rem;align-content:flex-start}.tierlist-card{border:1px solid var(--md-default-fg-color--light);background:var(--md-default-bg-color);color:var(--md-default-fg-color);border-radius:.3rem;padding:.5rem .65rem;cursor:grab}.tierlist-card:hover{border-color:var(--md-accent-fg-color);transform:translateY(-1px)}@media(max-width:600px){.tierlist-zone{grid-template-columns:3.5rem 1fr}.tierlist-zone h3{padding:.8rem .2rem}.tierlist-card{font-size:.8rem;padding:.4rem .45rem}}
+/* Tierlist Maker — reutiliza os tokens --wiki-* e garante contraste WCAG AA (>= 4.5:1). */
+.tierlist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.tierlist-actions button,
+.tier-import {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--wiki-tap-min);
+  padding: .5rem .9rem;
+  border: 1px solid var(--wiki-purple);
+  border-radius: var(--wiki-radius-sm);
+  background: var(--wiki-purple);
+  color: #fff;
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tierlist-actions button:hover,
+.tier-import:hover {
+  background: var(--wiki-purple-dark);
+}
+
+[data-md-color-scheme="slate"] .tierlist-actions button,
+[data-md-color-scheme="slate"] .tier-import {
+  background: var(--wiki-gold);
+  border-color: var(--wiki-gold-border);
+  color: var(--wiki-night);
+}
+
+[data-md-color-scheme="slate"] .tierlist-actions button:hover,
+[data-md-color-scheme="slate"] .tier-import:hover {
+  background: var(--wiki-gold-hover);
+}
+
+.tierlist-actions .tierlist-secondary {
+  background: transparent;
+  border-color: var(--wiki-border-strong);
+  color: var(--wiki-ink);
+}
+
+.tierlist-actions .tierlist-secondary:hover {
+  background: var(--wiki-surface-alt);
+}
+
+.tier-import input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.tierlist-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  align-items: end;
+  margin: .75rem 0 1rem;
+}
+
+.tierlist-toolbar label {
+  display: grid;
+  gap: .25rem;
+  flex: 1 1 12rem;
+  font-size: .75rem;
+  font-weight: 700;
+  color: var(--wiki-ink);
+}
+
+.tierlist-toolbar input,
+.tierlist-toolbar select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--wiki-tap-min);
+  padding: .45rem .65rem;
+  border: 1px solid var(--wiki-border-strong);
+  border-radius: var(--wiki-radius-sm);
+  background: var(--wiki-field);
+  color: var(--wiki-ink);
+  font: inherit;
+  font-weight: 500;
+}
+
+.tierlist-hint {
+  margin: .2rem 0 .85rem;
+  color: var(--wiki-muted);
+  font-size: .78rem;
+}
+
+.tierlist-board {
+  display: grid;
+  gap: .7rem;
+}
+
+.tierlist-zone {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  min-height: 4.25rem;
+  border: 1px solid var(--wiki-border-strong);
+  border-radius: var(--wiki-radius);
+  overflow: hidden;
+  background: var(--wiki-surface);
+}
+
+.tierlist-zone.is-dragover {
+  outline: 3px dashed var(--wiki-gold);
+  outline-offset: -3px;
+}
+
+.md-typeset .tierlist-zone h2 {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: .75rem .4rem;
+  text-align: center;
+  font-size: .95rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  background: var(--wiki-purple);
+  color: #fff;
+}
+
+/* Cores com contraste >= 4.5:1 */
+.md-typeset .tierlist-zone[data-tier="S"] h2 {
+  background: #f4bc42;
+  color: #201332;
+}
+
+.md-typeset .tierlist-zone[data-tier="A"] h2 {
+  background: #54c9ec;
+  color: #201332;
+}
+
+.md-typeset .tierlist-zone[data-tier="B"] h2 {
+  background: #7549aa;
+  color: #fff;
+}
+
+.md-typeset .tierlist-zone[data-tier="C"] h2 {
+  background: #704124;
+  color: #fff0c9;
+}
+
+.md-typeset .tierlist-zone[data-tier="Teste"] h2 {
+  background: #391c61;
+  color: #fff;
+}
+
+.tierlist-zone[data-tier="pool"] {
+  margin-top: 1rem;
+}
+
+.md-typeset .tierlist-zone[data-tier="pool"] h2 {
+  background: var(--wiki-surface-alt);
+  color: var(--wiki-ink);
+  border-inline-end: 1px solid var(--wiki-border);
+  font-size: .82rem;
+}
+
+.tierlist-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  padding: .65rem;
+  align-content: flex-start;
+  min-height: 3.5rem;
+}
+
+.tierlist-empty {
+  color: var(--wiki-muted);
+  font-size: .74rem;
+  align-self: center;
+}
+
+.tierlist-card {
+  min-height: var(--wiki-tap-min);
+  border: 1px solid var(--wiki-border-strong);
+  background: var(--wiki-field);
+  color: var(--wiki-ink);
+  border-radius: var(--wiki-radius-sm);
+  padding: .45rem .75rem;
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 600;
+  cursor: grab;
+  transition: border-color .15s ease, transform .15s ease;
+}
+
+.tierlist-card:hover {
+  border-color: var(--md-typeset-a-color);
+  transform: translateY(-1px);
+}
+
+.tierlist-card:active {
+  cursor: grabbing;
+}
+
+.tierlist-app :focus-visible {
+  outline: 3px solid var(--wiki-focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .tierlist-zone {
+    grid-template-columns: 4rem 1fr;
+  }
+  .md-typeset .tierlist-zone h2 {
+    padding: .6rem .25rem;
+    font-size: .82rem;
+  }
+  .tierlist-card {
+    font-size: .76rem;
+    padding: .45rem .65rem;
+  }
+  .tierlist-actions button,
+  .tier-import {
+    flex: 1 1 8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tierlist-card {
+    transition: none;
+  }
+}
