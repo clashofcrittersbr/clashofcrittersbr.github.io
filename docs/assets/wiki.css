@@ -73,6 +73,13 @@
   outline-offset: .18rem;
 }
 
+.md-typeset button:focus-visible,
+.md-typeset input:focus-visible,
+.md-typeset select:focus-visible {
+  outline: 3px solid var(--wiki-gold);
+  outline-offset: 2px;
+}
+
 .md-content__inner:has(.wiki-hero) {
   position: relative;
 }
