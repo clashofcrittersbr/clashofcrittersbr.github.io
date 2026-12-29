@@ -30,8 +30,7 @@ Sua enciclopédia brasileira de Clash of Critters.
 [Guia de iniciante](comece-aqui.md){ .md-button .wiki-secondary }
 
 <a class="wiki-community-cta" href="https://chat.whatsapp.com/GtelcdyFmZxChsFBJi3POG" target="_blank" rel="noopener">
-<span class="wiki-community-geode" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-<span class="wiki-community-cta-copy"><strong>Entre na comunidade</strong><small>Troque ideias no grupo Urutataris BR</small></span>
+<img src="assets/community-amethyst.png" alt="Entrar na comunidade Urutataris BR" loading="eager" width="2048" height="682">
 </a>
 
 </div>
