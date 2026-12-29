@@ -205,6 +205,11 @@
   color: #fffaff;
 }
 
+.md-typeset .wiki-hero .wiki-community {
+  border-color: #8de0a8;
+  color: #effff3;
+}
+
 .md-typeset .wiki-hero .md-button:hover,
 .md-typeset .wiki-hero .md-button:focus-visible {
   border-color: #fff;

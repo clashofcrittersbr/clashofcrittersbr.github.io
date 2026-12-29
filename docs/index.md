@@ -28,6 +28,7 @@ Sua enciclopédia brasileira de Clash of Critters.
 
 [Explorar formações](formacoes/index.md){ .md-button .md-button--primary .wiki-primary }
 [Guia de iniciante](comece-aqui.md){ .md-button .wiki-secondary }
+[Entrar na comunidade](https://chat.whatsapp.com/GtelcdyFmZxChsFBJi3POG){ .md-button .wiki-community target="_blank" rel="noopener" }
 
 </div>
 
