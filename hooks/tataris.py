@@ -34,11 +34,11 @@ def on_page_markdown(markdown, *, page, config, files, **kwargs):
         def options(values):
             return ''.join(f'<option value="{escape(v)}">{escape(v)}</option>' for v in values)
         controls = f'''<div class="tc-filters" hidden>
-<label>Buscar Tatari<input id="tc-search" type="search" placeholder="Nome da forma ou linhagem" autocomplete="off"></label>
+<label for="tc-search">Buscar Tatari<input id="tc-search" type="search" placeholder="Nome da forma ou linhagem" autocomplete="off" aria-controls="tc-grid tc-empty"></label>
 <label>Elemento<select id="tc-element"><option value="">Todos os elementos</option>{options(['Água','Fogo','Planta','Pedra','Elétrico'])}</select></label>
 <label>Grau<select id="tc-tier"><option value="">Todos os graus</option>{options(sorted(set(r['tier'] for r in records.values())))}</select></label>
 <label>Papel na equipe<select id="tc-use"><option value="">Todos os usos</option>{options(['Frente','Dano','Cura','Suporte'])}</select></label>
-<button type="button" id="tc-clear">Limpar filtros</button></div>'''
+<button type="button" id="tc-clear" aria-label="Limpar busca e filtros">Limpar filtros</button></div>'''
         cards = []
         for r in records.values():
             full = bool(r['detail'])
@@ -49,7 +49,7 @@ def on_page_markdown(markdown, *, page, config, files, **kwargs):
 {image(r['portrait'],r['name']+' · '+r['tier'],112)}
 <h2><a href="{escape(target)}">{r['name']}</a></h2><span class="tc-use">{r['use']}</span>
 <p>{escape(r['note'])}</p><p class="tc-card-footer">{'Consultar família →' if full else 'Ver na tier list →'}</p></article>''')
-        html = f'''<div class="tc-catalog"><div class="tc-coverage"><strong>{len(records)} formas para consultar</strong><span>67 famílias · base histórica com correções documentadas</span></div>{controls}<p id="tc-count" role="status" aria-live="polite">{len(records)} formas disponíveis</p><div class="tc-grid">{''.join(cards)}</div><div id="tc-empty" hidden><h2>Nenhuma forma encontrada</h2><p>Tente outro nome ou remova um filtro. O catálogo contém apenas as formas já cadastradas.</p></div></div>'''
+        html = f'''<div class="tc-catalog"><div class="tc-coverage"><strong>{len(records)} formas para consultar</strong><span>67 famílias · base histórica com correções documentadas</span></div>{controls}<p id="tc-count" role="status" aria-live="polite">{len(records)} formas disponíveis</p><div id="tc-grid" class="tc-grid">{''.join(cards)}</div><div id="tc-empty" hidden><h2>Nenhuma forma encontrada</h2><p>Tente outro nome ou remova um filtro. O catálogo contém apenas as formas já cadastradas.</p></div></div>'''
         markdown = markdown.replace('<!-- tatari-catalog -->',html)
 
     if '<!-- tatari-profile:pyropup -->' in markdown:

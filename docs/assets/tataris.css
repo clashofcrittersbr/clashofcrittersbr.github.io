@@ -7,6 +7,9 @@
 .tc-filters input,.tc-filters select { min-width:0; width:100%; height:2.3rem; padding:.4rem .55rem; background:var(--wiki-surface); color:var(--md-default-fg-color); border:1px solid var(--wiki-border); border-radius:.4rem; font:inherit; }
 .tc-filters button { justify-self:start; padding:.3rem 0; color:var(--md-typeset-a-color); cursor:pointer; font-size:.72rem; text-decoration:underline; }
 #tc-count { font-size:.75rem; color:var(--wiki-muted); }
+#tc-empty { margin:1rem 0; padding:.9rem 1rem; border:1px dashed var(--wiki-border); border-radius:var(--wiki-radius); background:var(--wiki-surface); }
+#tc-empty h2 { margin:0 0 .25rem; font-size:1rem; }
+#tc-empty p { margin:0; color:var(--wiki-muted); font-size:.78rem; }
 .tc-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,10rem),1fr)); gap:.8rem; }
 .tc-card { position:relative; display:flex; align-items:center; flex-direction:column; min-width:0; padding:.75rem; border:1px solid var(--wiki-border); border-radius:var(--wiki-radius); background:var(--wiki-surface); transition:border-color .15s; }
 .tc-card:hover,.tc-card:focus-within { border-color:var(--md-typeset-a-color); }
