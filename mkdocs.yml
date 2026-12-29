@@ -10,8 +10,8 @@ theme:
   name: material
   language: pt-BR
   font: false
-  logo: assets/urutataris.webp
-  favicon: assets/urutataris.webp
+  logo: assets/urutataris-logo.webp
+  favicon: assets/urutataris-logo.webp
   features:
     - navigation.tabs
     - navigation.tabs.sticky
@@ -61,9 +61,9 @@ markdown_extensions:
       check_paths: true
 
 extra_css:
+  - assets/wiki.css
   - stylesheets/formation-guides.css
   - stylesheets/event-groups.css
-  - assets/wiki.css
   - stylesheets/evolution-guide.css
   - stylesheets/patch-052.css
   - assets/tataris.css

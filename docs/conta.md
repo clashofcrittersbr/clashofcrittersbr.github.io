@@ -6,9 +6,9 @@ Esta área é opcional. A wiki pública continua disponível sem login. Ao auten
 
 <svg class="dojo-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
   <symbol id="dojo-agua" viewBox="0 0 32 32"><path d="M16 2C12 8 6 14 6 20a10 10 0 0 0 20 0C26 14 20 8 16 2Z"/><path d="M11 21a5 5 0 0 0 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="dojo-fogo" viewBox="0 0 32 32"><path d="M17 2c2 6-2 8-2 12-2-1-3-4-3-6C8 12 5 16 5 21a11 11 0 0 0 22 0c0-7-4-10-6-12 0 4-1 5-3 7 0-5 2-9-1-14Z"/><path d="M16 17c-1 4-4 5-4 8a4 4 0 0 0 8 0c0-3-2-5-4-8Z" fill="var(--account-surface)"/></symbol>
-  <symbol id="dojo-planta" viewBox="0 0 32 32"><path d="M28 4C12 4 5 8 5 19a9 9 0 0 0 9 9C25 28 28 20 28 4Z"/><path d="M7 26c5-7 10-11 17-15" fill="none" stroke="var(--account-surface)" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="dojo-pedra" viewBox="0 0 32 32"><path d="M10 4h12l8 12-7 12H9L2 16 10 4Z"/><path d="m10 4 6 12-7 12m13-24-6 12 7 12M2 16h28" fill="none" stroke="var(--account-surface)" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="dojo-fogo" viewBox="0 0 32 32"><path d="M17 2c2 6-2 8-2 12-2-1-3-4-3-6C8 12 5 16 5 21a11 11 0 0 0 22 0c0-7-4-10-6-12 0 4-1 5-3 7 0-5 2-9-1-14Z"/><path d="M16 17c-1 4-4 5-4 8a4 4 0 0 0 8 0c0-3-2-5-4-8Z" fill="var(--wiki-surface)"/></symbol>
+  <symbol id="dojo-planta" viewBox="0 0 32 32"><path d="M28 4C12 4 5 8 5 19a9 9 0 0 0 9 9C25 28 28 20 28 4Z"/><path d="M7 26c5-7 10-11 17-15" fill="none" stroke="var(--wiki-surface)" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="dojo-pedra" viewBox="0 0 32 32"><path d="M10 4h12l8 12-7 12H9L2 16 10 4Z"/><path d="m10 4 6 12-7 12m13-24-6 12 7 12M2 16h28" fill="none" stroke="var(--wiki-surface)" stroke-width="1.5" stroke-linejoin="round"/></symbol>
   <symbol id="dojo-eletrico" viewBox="0 0 32 32"><path d="M18 2 6 18h9l-2 12 13-17h-9l1-11Z"/></symbol>
 </svg>
 

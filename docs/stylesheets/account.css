@@ -1,123 +1,318 @@
-/* Cartão de conta alinhado à paleta da wiki em ambos os temas. */
+/* Cartão de conta e widget de sessão no cabeçalho — reutiliza os tokens --wiki-*. */
 .account-card {
-  --account-surface: #faf7ff;
-  --account-ink: #201332;
-  --account-muted: #564568;
-  --account-field: #fff;
-  --account-border: #baa7d5;
-  --account-gold: #f4bc42;
   max-width: 42rem;
   margin: 1rem auto;
   padding: clamp(1rem, 3vw, 1.6rem);
-  border: 1px solid var(--account-border);
-  border-top: .3rem solid var(--account-gold);
-  border-radius: 1rem;
-  background: var(--account-surface);
-  color: var(--account-ink);
-  box-shadow: 0 .6rem 1.8rem #180e291c;
+  border: 1px solid var(--wiki-border-strong);
+  border-radius: var(--wiki-radius-lg);
+  background: var(--wiki-surface);
+  color: var(--wiki-ink);
+  box-shadow: inset 0 4px 0 var(--wiki-gold), var(--wiki-shadow);
+  overflow: hidden;
 }
-[data-md-color-scheme="slate"] .account-card {
-  --account-surface: #271a3c;
-  --account-ink: #fffaff;
-  --account-muted: #cfc1e1;
-  --account-field: #1c112d;
-  --account-border: #594275;
+
+.md-typeset .account-card h2 {
+  margin: .4rem 0 .75rem;
+  color: var(--wiki-ink);
 }
-.md-typeset .account-card h2 { margin: .5rem 0 .75rem; color: var(--account-ink); }
-.account-card p { color: var(--account-muted); }
-.account-card strong { color: var(--account-ink); }
-.account-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-.account-form { display: grid; gap: .9rem; }
-.account-form label { display: grid; gap: .35rem; color: var(--account-ink); font-weight: 700; }
+
+.account-card p {
+  color: var(--wiki-muted);
+}
+
+.account-card strong {
+  color: var(--wiki-ink);
+}
+
+.account-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.account-form {
+  display: grid;
+  gap: .9rem;
+}
+
+.account-form label {
+  display: grid;
+  gap: .35rem;
+  color: var(--wiki-ink);
+  font-weight: 700;
+}
+
 .account-form input {
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
-  min-height: 44px;
+  min-height: var(--wiki-tap-min);
   padding: .6rem .7rem;
-  border: 1px solid var(--account-border);
+  border: 1px solid var(--wiki-border-strong);
   border-radius: .55rem;
-  background: var(--account-field);
-  color: var(--account-ink);
+  background: var(--wiki-field);
+  color: var(--wiki-ink);
   font: inherit;
 }
+
 .account-form input:focus-visible,
-.account-button:focus-visible { outline: 3px solid var(--account-gold); outline-offset: 2px; }
-.account-form input:focus-visible { border-color: #d29b36; }
+.account-button:focus-visible {
+  outline: 3px solid var(--wiki-gold);
+  outline-offset: 2px;
+}
+
+.account-form input:focus-visible {
+  border-color: var(--wiki-gold-border);
+}
+
 .account-form fieldset {
   min-width: 0;
   margin: .25rem 0 0;
   padding: .8rem;
-  border: 1px solid var(--account-border);
-  border-radius: .7rem;
+  border: 1px solid var(--wiki-border-strong);
+  border-radius: var(--wiki-radius);
 }
-.account-form legend { padding: 0 .4rem; color: var(--account-ink); font-weight: 700; }
-.account-status { margin: .5rem 0 .9rem; color: var(--account-muted); font-weight: 700; }
+
+.account-form legend {
+  padding: 0 .4rem;
+  color: var(--wiki-ink);
+  font-weight: 700;
+}
+
+.account-status {
+  margin: .25rem 0 .9rem;
+  color: var(--wiki-muted);
+  font-weight: 700;
+  font-size: .82rem;
+}
+
 .account-status[hidden],
 .account-form[hidden],
-.account-card [data-account-login][hidden] { display: none; }
-.account-status[data-kind="error"] { color: #a42c27; }
-.account-status[data-kind="success"] { color: #166140; }
-[data-md-color-scheme="slate"] .account-status[data-kind="error"] { color: #ffb5ad; }
-[data-md-color-scheme="slate"] .account-status[data-kind="success"] { color: #9ee2b7; }
-.dojo-symbols { position: absolute; width: 0; height: 0; overflow: hidden; }
-.dojo-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .6rem; }
-.dojo-element { display: flex; align-items: center; gap: .3rem; min-width: 0; font-size: .75rem; }
-.dojo-element svg { width: 1.25rem; height: 1.25rem; flex: none; fill: currentColor; }
+.account-card [data-account-login][hidden] {
+  display: none;
+}
+
+.account-status[data-kind="error"] {
+  color: var(--wiki-error);
+}
+
+.account-status[data-kind="success"] {
+  color: var(--wiki-success);
+}
+
+.dojo-symbols {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.dojo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .6rem;
+}
+
+.dojo-element {
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+  min-width: 0;
+  font-size: .75rem;
+}
+
+.dojo-element svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  fill: currentColor;
+}
+
 .dojo-element--agua { color: #086895; }
 .dojo-element--fogo { color: #bb3d25; }
 .dojo-element--planta { color: #24794a; }
 .dojo-element--pedra { color: #815a31; }
 .dojo-element--eletrico { color: #946700; }
+
 [data-md-color-scheme="slate"] .dojo-element--agua { color: #86cbed; }
 [data-md-color-scheme="slate"] .dojo-element--fogo { color: #ff9d7f; }
 [data-md-color-scheme="slate"] .dojo-element--planta { color: #9cdea8; }
 [data-md-color-scheme="slate"] .dojo-element--pedra { color: #d8bb8e; }
 [data-md-color-scheme="slate"] .dojo-element--eletrico { color: #f7d977; }
+
 .account-button {
-  min-height: 44px;
+  min-height: var(--wiki-tap-min);
   padding: .6rem 1rem;
-  border: 1px solid #b98d39;
+  border: 1px solid var(--wiki-gold-border);
   border-radius: .55rem;
-  background: var(--account-gold);
-  color: #201332;
+  background: var(--wiki-gold);
+  color: var(--wiki-night);
   font: inherit;
   font-weight: 800;
   cursor: pointer;
 }
-.account-button:hover { background: #ffe1a4; }
-.account-button--secondary { border-color: var(--account-border); background: transparent; color: var(--account-ink); }
-.account-button--secondary:hover { background: var(--account-field); }
-.account-button:disabled { opacity: .55; cursor: wait; }
+
+.account-button:hover {
+  background: var(--wiki-gold-hover);
+}
+
+.account-button--secondary {
+  border-color: var(--wiki-border-strong);
+  background: transparent;
+  color: var(--wiki-ink);
+}
+
+.account-button--secondary:hover {
+  background: var(--wiki-surface-alt);
+}
+
+.account-button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
 @media (max-width: 580px) {
   .dojo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .account-actions { flex-direction: column; }
   .account-button { width: 100%; }
 }
 
-.account-avatar { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .5rem 1rem; }
-.account-avatar img { width: 88px; height: 88px; object-fit: cover; border: 2px solid var(--account-gold); border-radius: 50%; grid-row: span 2; }
-.account-avatar img[hidden] { display: none; }
-.account-avatar p { margin: 0; font-size: .8rem; }
-.site-account-widget { display: inline-flex; align-items: center; gap: .2rem; margin-left: .45rem; min-width: 0; }
-.site-account-link { display: inline-flex; align-items: center; gap: .4rem; min-height: 40px; max-width: 13rem; padding: .2rem .5rem; border: 1px solid #d4ba73; border-radius: 999px; color: #f6e7b8; font-size: .65rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
-.site-account-link:hover, .site-account-link:focus-visible, .site-account-copy:hover, .site-account-copy:focus-visible { background: #f4bc42; color: #201332; }
-.site-account-details { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
-.site-account-label, .site-account-meta { overflow: hidden; text-overflow: ellipsis; }
-.site-account-meta { display: block; font-size: .53rem; font-weight: 500; }
-.site-account-meta[hidden], .site-account-copy[hidden] { display: none; }
-.site-account-icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex: none; border-radius: 50%; background: #d4ba73; color: #201332; }
-.site-account-icon img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
-.site-account-copy { display: inline-flex; align-items: center; justify-content: center; width: 32px; min-height: 40px; padding: 0; border: 1px solid #d4ba73; border-radius: .5rem; background: transparent; color: #f6e7b8; font: inherit; font-size: .85rem; cursor: pointer; }
+.account-avatar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: .5rem 1rem;
+}
+
+.account-avatar img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border: 2px solid var(--wiki-gold);
+  border-radius: 50%;
+  grid-row: span 2;
+}
+
+.account-avatar img[hidden] {
+  display: none;
+}
+
+.account-avatar p {
+  margin: 0;
+  font-size: .8rem;
+}
+
+/* Widget de conta no cabeçalho global */
+.site-account-widget {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  margin-left: .4rem;
+  min-width: 0;
+  flex: none;
+}
+
+.site-account-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  min-height: 36px;
+  max-width: 13rem;
+  padding: .2rem .55rem .2rem .25rem;
+  border: 1px solid var(--wiki-gold);
+  border-radius: 999px;
+  color: var(--wiki-cream);
+  font-size: .68rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-account-link:hover,
+.site-account-link:focus-visible,
+.site-account-copy:hover,
+.site-account-copy:focus-visible {
+  background: var(--wiki-gold);
+  color: var(--wiki-night);
+}
+
+.site-account-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.2;
+}
+
+.site-account-label,
+.site-account-meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-account-meta {
+  display: block;
+  font-size: .6rem;
+  font-weight: 500;
+}
+
+.site-account-meta[hidden],
+.site-account-copy[hidden] {
+  display: none;
+}
+
+.site-account-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--wiki-gold);
+  color: var(--wiki-night);
+}
+
+.site-account-icon img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.site-account-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border: 1px solid var(--wiki-gold);
+  border-radius: .5rem;
+  background: transparent;
+  color: var(--wiki-cream);
+  font: inherit;
+  font-size: .88rem;
+  cursor: pointer;
+}
+
 @media (max-width: 760px) {
   .site-account-widget { margin-left: .15rem; }
-  .site-account-link { max-width: 9rem; padding: .2rem; }
-  .site-account-meta { max-width: 6.5rem; }
+  .site-account-link { max-width: 8.5rem; padding: .15rem .45rem .15rem .15rem; }
+  .site-account-meta { max-width: 6rem; }
   .account-avatar { grid-template-columns: 1fr; }
   .account-avatar img { grid-row: auto; }
 }
-@media (max-width: 430px) {
-  .site-account-link { max-width: 7rem; }
-  .site-account-meta { max-width: 4.5rem; }
-  .site-account-copy { width: 28px; }
+
+@media (max-width: 480px) {
+  .site-account-link {
+    max-width: 2.35rem;
+    padding: .15rem;
+    justify-content: center;
+  }
+  .site-account-details {
+    display: none;
+  }
+  .site-account-copy {
+    min-width: 36px;
+  }
 }
