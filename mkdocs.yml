@@ -1,6 +1,6 @@
 site_name: Wiki Urutataris BR
-site_description: Wiki independente em português sobre Clash of Critters.
-site_url: !ENV [SITE_URL, '']
+site_description: Enciclopédia brasileira de Clash of Critters — Wiki Urutataris BR.
+site_url: https://clashofcrittersbr.github.io/
 repo_name: GitHub
 repo_url: https://github.com/clashofcrittersbr/clashofcrittersbr.github.io
 edit_uri: edit/main/docs/
