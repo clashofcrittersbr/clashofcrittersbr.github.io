@@ -6,6 +6,10 @@ Este arquivo reúne as mudanças que afetam quem consulta a wiki. Os detalhes de
 
 - A wiki passa a se chamar Wiki Urutataris BR. Os temas claro e escuro passam a usar roxo e dourado em toda a wiki. O brasão da comunidade substitui o mapa na página inicial. Os endereços continuam os mesmos.
 
+- Auditoria e reestruturação de UX/UI da Wiki Urutataris BR: tokens visuais unificados nos temas claro e escuro, diagramas SVG atualizados para a paleta roxa e dourada, brasão otimizado para carregamento rápido no cabeçalho e página inicial, grade 3×2 equilibrada na home (com atalho para a prévia 0.53 e sem sobreposição do botão de edição), acesso **Entrar** no cabeçalho independente do CDN externo, correção do truncamento do título e da borda do cartão de conta no celular.
+
+- Catálogo de Tataris aprimorado com ordenação (padrão, nome e grau), restauração de filtros pela URL ao voltar das fichas, seletores sem corte de texto e estado vazio com ação rápida. Tierlist Maker reorganizado com faixas **S, A, B, C e Teste** (compatível com JSON T1–T4 antigo), contraste acessível, busca no Banco, seleção de destino para toque/teclado e preservação de foco. Planejador de evoluções e times de eventos trazidos para mais perto do topo, com hierarquia de títulos e navegação corrigidas em Colabore, Formações, Atualizações, Ferramentas e ficha do Pyropup.
+
 - Conta no cabeçalho em toda a wiki: avatar, nick, nível atual e UID copiável ao lado do GitHub. O nível pode ser editado no perfil mesmo fora da lista de membros; o avatar agora é enviado por arquivo PNG/JPG/WebP. Migração 007 necessária.
 
 - Formulário manual de gerenciamento do calendário removido da página de times após a automatização das edições regulares.
