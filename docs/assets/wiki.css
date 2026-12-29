@@ -205,10 +205,19 @@
   color: #fffaff;
 }
 
-.md-typeset .wiki-hero .wiki-community {
-  border-color: #8de0a8;
-  color: #effff3;
+.wiki-community-cta {
+  display: block;
+  width: min(100%, 23rem);
+  margin-top: .55rem;
+  text-decoration: none;
 }
+
+.wiki-community-cta:hover,
+.wiki-community-cta:focus-visible {
+  filter: brightness(1.08) drop-shadow(0 .25rem .45rem #160e2455);
+}
+
+.wiki-community-cta img { display: block; width: 100%; height: auto; }
 
 .md-typeset .wiki-hero .md-button:hover,
 .md-typeset .wiki-hero .md-button:focus-visible {

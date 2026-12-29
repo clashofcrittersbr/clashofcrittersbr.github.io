@@ -28,7 +28,10 @@ Sua enciclopédia brasileira de Clash of Critters.
 
 [Explorar formações](formacoes/index.md){ .md-button .md-button--primary .wiki-primary }
 [Guia de iniciante](comece-aqui.md){ .md-button .wiki-secondary }
-[Entrar na comunidade](https://chat.whatsapp.com/GtelcdyFmZxChsFBJi3POG){ .md-button .wiki-community target="_blank" rel="noopener" }
+
+<a class="wiki-community-cta" href="https://chat.whatsapp.com/GtelcdyFmZxChsFBJi3POG" target="_blank" rel="noopener">
+<img src="assets/community-amethyst.png" alt="Entrar na comunidade Urutataris BR" loading="eager" width="2048" height="682">
+</a>
 
 </div>
 
