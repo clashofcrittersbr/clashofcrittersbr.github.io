@@ -28,7 +28,11 @@ Sua enciclopédia brasileira de Clash of Critters.
 
 [Explorar formações](formacoes/index.md){ .md-button .md-button--primary .wiki-primary }
 [Guia de iniciante](comece-aqui.md){ .md-button .wiki-secondary }
-[Entrar na comunidade](https://chat.whatsapp.com/GtelcdyFmZxChsFBJi3POG){ .md-button .wiki-community target="_blank" rel="noopener" }
+
+<a class="wiki-community-cta" href="https://chat.whatsapp.com/GtelcdyFmZxChsFBJi3POG" target="_blank" rel="noopener">
+<span class="wiki-community-geode" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+<span class="wiki-community-cta-copy"><strong>Entre na comunidade</strong><small>Troque ideias no grupo Urutataris BR</small></span>
+</a>
 
 </div>
 
